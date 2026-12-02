@@ -9,9 +9,11 @@
  *
  * - `'ly.img.video.timeline.background'` - Page background color control
  * - `'ly.img.video.timeline.split'` - Split the selected clip at the playhead
+ * - `'ly.img.video.timeline.splitTool'` - Split tool: click a clip to split it
  * - `'ly.img.video.timeline.playbackInfo'` - Playback time / total duration
  * - `'ly.img.video.timeline.playPause'` - Play/pause button
  * - `'ly.img.video.timeline.loop'` - Loop playback toggle
+ * - `'ly.img.video.timeline.cameraView'` - Show the canvas through the page camera
  * - `'ly.img.video.timeline.zoom'` - Timeline zoom controls
  * - `'ly.img.video.timeline.toggle'` - Expand/collapse the timeline
  * - `'ly.img.spacer'` - Flexible space separating groups
