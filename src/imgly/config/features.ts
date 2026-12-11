@@ -77,6 +77,7 @@ export function setupFeatures(cesdk: CreativeEditorSDK): void {
         clip: { options: { expand: { enabled: false } } }
       }
     }
+    // 'ly.img.video.voiceover': { enabled: true },
     // 'ly.img.volume': { enabled: true },
   });
 }
