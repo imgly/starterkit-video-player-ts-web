@@ -30,6 +30,7 @@ import type CreativeEditorSDK from '@cesdk/cesdk-js';
  */
 export function setupSettings(cesdk: CreativeEditorSDK): void {
   cesdk.engine.editor.setSetting('clip/defaultTransitionOverlapEnabled', false);
+
   // ============================================================================
   // SCOPE SETTINGS - DISABLE EDITING
   // Deny all editing operations to enforce read-only playback mode
@@ -39,7 +40,6 @@ export function setupSettings(cesdk: CreativeEditorSDK): void {
   // Disable element selection - users cannot select blocks
   cesdk.engine.editor.setGlobalScope('editor/select', 'Deny');
 
-  // Disable content addition - users cannot add new elements
   cesdk.engine.editor.setGlobalScope('editor/add', 'Deny');
   // #endregion
 
